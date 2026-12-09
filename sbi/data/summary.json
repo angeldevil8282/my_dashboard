@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026/12/09 15:40:22",
-    "prediction": -0.477,
+    "timestamp": "2026/12/09 15:50:38",
+    "prediction": -0.49,
     "coverage": "103/104",
     "params": {
         "coeff": 0.9,
@@ -9,11 +9,11 @@
     "sector_stats": [
         {
             "name": "銀行業",
-            "contrib": -0.2485
+            "contrib": -0.2545
         },
         {
             "name": "電気機器",
-            "contrib": -0.1326
+            "contrib": -0.1403
         },
         {
             "name": "情報・通信",
@@ -21,75 +21,75 @@
         },
         {
             "name": "医薬品",
-            "contrib": -0.0412
-        },
-        {
-            "name": "卸売業",
-            "contrib": -0.0384
-        },
-        {
-            "name": "機械",
-            "contrib": -0.0375
+            "contrib": -0.0431
         },
         {
             "name": "保険業",
-            "contrib": -0.0338
+            "contrib": -0.0419
+        },
+        {
+            "name": "卸売業",
+            "contrib": -0.0418
+        },
+        {
+            "name": "機械",
+            "contrib": -0.0373
         },
         {
             "name": "輸送用機器",
-            "contrib": -0.0294
+            "contrib": -0.0312
         },
         {
             "name": "食料品",
-            "contrib": 0.0233
-        },
-        {
-            "name": "鉄鋼",
-            "contrib": -0.019
-        },
-        {
-            "name": "ガラス・土石",
-            "contrib": -0.0178
-        },
-        {
-            "name": "サービス業",
-            "contrib": 0.0147
-        },
-        {
-            "name": "不動産業",
-            "contrib": 0.0146
-        },
-        {
-            "name": "精密機器",
-            "contrib": -0.0144
-        },
-        {
-            "name": "建設業",
-            "contrib": -0.0143
+            "contrib": 0.0281
         },
         {
             "name": "化学",
-            "contrib": 0.0138
+            "contrib": 0.0218
         },
         {
-            "name": "海運業",
-            "contrib": 0.0131
+            "name": "鉄鋼",
+            "contrib": -0.0184
+        },
+        {
+            "name": "不動産業",
+            "contrib": 0.0178
+        },
+        {
+            "name": "精密機器",
+            "contrib": -0.0177
+        },
+        {
+            "name": "建設業",
+            "contrib": -0.0177
+        },
+        {
+            "name": "ガラス・土石",
+            "contrib": -0.0152
         },
         {
             "name": "小売業",
-            "contrib": 0.0118
+            "contrib": 0.0137
         },
         {
-            "name": "非鉄金属",
-            "contrib": -0.0116
+            "name": "サービス業",
+            "contrib": 0.0129
         },
         {
             "name": "その他製品",
-            "contrib": 0.0095
+            "contrib": 0.011
+        },
+        {
+            "name": "海運業",
+            "contrib": 0.0108
+        },
+        {
+            "name": "非鉄金属",
+            "contrib": -0.0104
         },
         {
             "name": "鉱業",
-            "contrib": 0.0054
+            "contrib": 0.0077
         },
         {
             "name": "繊維製品",
@@ -101,11 +101,11 @@
         },
         {
             "name": "石油・石炭",
-            "contrib": 0.0029
+            "contrib": 0.0026
         },
         {
             "name": "証券・先物",
-            "contrib": -0.0027
+            "contrib": -0.0025
         }
     ]
 }
