@@ -1,22 +1,22 @@
 {
-    "date": "2026-12-25 15:00:39",
+    "date": "2026-12-25 15:10:15",
     "stocks": [
         {
             "name": "日経平均",
             "symbol": "^N225",
-            "current_price": 60243.6,
+            "current_price": 60245.3,
             "change_pct": -0.61,
             "reference_price": 38000,
-            "diff_to_target": -22243.6,
+            "diff_to_target": -22245.3,
             "target_down": -1.0
         },
         {
             "name": "TOPIX",
             "symbol": "1305.T",
-            "current_price": 4155.0,
-            "change_pct": -0.41,
+            "current_price": 4153.0,
+            "change_pct": -0.46,
             "reference_price": 2500,
-            "diff_to_target": -1655.0,
+            "diff_to_target": -1653.0,
             "target_down": -1.0
         },
         {
@@ -49,19 +49,19 @@
         {
             "name": "ビットコイン(JPN)",
             "symbol": "BTC-JPY",
-            "current_price": 8038986.0,
-            "change_pct": 0.96,
+            "current_price": 8050889.0,
+            "change_pct": 1.11,
             "reference_price": 10000000,
-            "diff_to_target": 1961014.0,
+            "diff_to_target": 1949111.0,
             "target_down": -5.0
         },
         {
             "name": "アドバンテスト",
             "symbol": "6857.T",
-            "current_price": 26640.0,
-            "change_pct": -2.15,
+            "current_price": 26655.0,
+            "change_pct": -2.09,
             "reference_price": 10000,
-            "diff_to_target": -16640.0,
+            "diff_to_target": -16655.0,
             "target_down": -5.0
         },
         {
@@ -76,100 +76,100 @@
         {
             "name": "ファーストリテイリング",
             "symbol": "9983.T",
-            "current_price": 76510.0,
-            "change_pct": 0.6,
+            "current_price": 76520.0,
+            "change_pct": 0.62,
             "reference_price": 40000,
-            "diff_to_target": -36510.0,
+            "diff_to_target": -36520.0,
             "target_down": -5.0
         },
         {
             "name": "ソフトバンクG",
             "symbol": "9984.T",
-            "current_price": 4413.0,
-            "change_pct": -2.3,
+            "current_price": 4416.0,
+            "change_pct": -2.24,
             "reference_price": 2000,
-            "diff_to_target": -2413.0,
+            "diff_to_target": -2416.0,
             "target_down": -5.0
         },
         {
             "name": "キオクシアホールディングス",
             "symbol": "285A.T",
-            "current_price": 8868.0,
-            "change_pct": -0.58,
+            "current_price": 8867.0,
+            "change_pct": -0.59,
             "reference_price": 7000,
-            "diff_to_target": -1868.0,
+            "diff_to_target": -1867.0,
             "target_down": -5.0
         },
         {
             "name": "ＴＤＫ",
             "symbol": "6762.T",
-            "current_price": 2625.5,
-            "change_pct": -1.39,
+            "current_price": 2626.5,
+            "change_pct": -1.35,
             "reference_price": 1300,
-            "diff_to_target": -1325.5,
+            "diff_to_target": -1326.5,
             "target_down": -3.0
         },
         {
             "name": "イビデン",
             "symbol": "4062.T",
-            "current_price": 5499.0,
-            "change_pct": -2.22,
+            "current_price": 5490.0,
+            "change_pct": -2.38,
             "reference_price": 2500,
-            "diff_to_target": -2999.0,
+            "diff_to_target": -2990.0,
             "target_down": -5.0
         },
         {
             "name": "ファナック",
             "symbol": "6954.T",
-            "current_price": 6116.0,
-            "change_pct": -1.86,
+            "current_price": 6106.0,
+            "change_pct": -2.02,
             "reference_price": 4000,
-            "diff_to_target": -2116.0,
+            "diff_to_target": -2106.0,
             "target_down": -3.0
         },
         {
             "name": "信越化学工業",
             "symbol": "4063.T",
-            "current_price": 5478.0,
-            "change_pct": -0.62,
+            "current_price": 5477.0,
+            "change_pct": -0.63,
             "reference_price": 4000,
-            "diff_to_target": -1478.0,
+            "diff_to_target": -1477.0,
             "target_down": -3.0
         },
         {
             "name": "ＫＤＤＩ",
             "symbol": "9433.T",
-            "current_price": 2895.5,
-            "change_pct": 0.33,
+            "current_price": 2896.5,
+            "change_pct": 0.36,
             "reference_price": 1500,
-            "diff_to_target": -1395.5,
+            "diff_to_target": -1396.5,
             "target_down": -3.0
         },
         {
             "name": "フジクラ",
             "symbol": "5803.T",
-            "current_price": 2346.0,
-            "change_pct": -1.76,
+            "current_price": 2345.5,
+            "change_pct": -1.78,
             "reference_price": 2000,
-            "diff_to_target": -346.0,
+            "diff_to_target": -345.5,
             "target_down": -3.0
         },
         {
             "name": "京セラ",
             "symbol": "6971.T",
-            "current_price": 2934.5,
-            "change_pct": -1.18,
+            "current_price": 2934.0,
+            "change_pct": -1.2,
             "reference_price": 2000,
-            "diff_to_target": -934.5,
+            "diff_to_target": -934.0,
             "target_down": -3.0
         },
         {
             "name": "村田製作所",
             "symbol": "6981.T",
-            "current_price": 5222.0,
-            "change_pct": -2.19,
+            "current_price": 5219.0,
+            "change_pct": -2.25,
             "reference_price": 3000,
-            "diff_to_target": -2222.0,
+            "diff_to_target": -2219.0,
             "target_down": -3.0
         },
         {
@@ -184,37 +184,37 @@
         {
             "name": "中外製薬",
             "symbol": "4519.T",
-            "current_price": 7279.0,
-            "change_pct": 0.08,
+            "current_price": 7278.0,
+            "change_pct": 0.07,
             "reference_price": 4000,
-            "diff_to_target": -3279.0,
+            "diff_to_target": -3278.0,
             "target_down": -3.0
         },
         {
             "name": "レーザーテック",
             "symbol": "6920.T",
-            "current_price": 37230.0,
-            "change_pct": -1.9,
+            "current_price": 37240.0,
+            "change_pct": -1.87,
             "reference_price": 15000,
-            "diff_to_target": -22230.0,
+            "diff_to_target": -22240.0,
             "target_down": -5.0
         },
         {
             "name": "太陽誘電",
             "symbol": "6976.T",
-            "current_price": 7415.0,
-            "change_pct": -2.52,
+            "current_price": 7402.0,
+            "change_pct": -2.69,
             "reference_price": 3000,
-            "diff_to_target": -4415.0,
+            "diff_to_target": -4402.0,
             "target_down": -3.0
         },
         {
             "name": "豊田通商",
             "symbol": "8015.T",
-            "current_price": 6226.0,
-            "change_pct": -0.32,
+            "current_price": 6218.0,
+            "change_pct": -0.45,
             "reference_price": 3000,
-            "diff_to_target": -3226.0,
+            "diff_to_target": -3218.0,
             "target_down": -3.0
         },
         {
@@ -229,10 +229,10 @@
         {
             "name": "コナミ",
             "symbol": "9766.T",
-            "current_price": 32210.0,
-            "change_pct": 0.91,
+            "current_price": 32250.0,
+            "change_pct": 1.03,
             "reference_price": 10000,
-            "diff_to_target": -22210.0,
+            "diff_to_target": -22250.0,
             "target_down": -3.0
         },
         {
@@ -247,19 +247,19 @@
         {
             "name": "ソニー",
             "symbol": "6758.T",
-            "current_price": 4253.0,
-            "change_pct": -0.21,
+            "current_price": 4250.0,
+            "change_pct": -0.28,
             "reference_price": 2000,
-            "diff_to_target": -2253.0,
+            "diff_to_target": -2250.0,
             "target_down": -3.0
         },
         {
             "name": "日東電工",
             "symbol": "6988.T",
-            "current_price": 3601.0,
-            "change_pct": 0.0,
+            "current_price": 3599.0,
+            "change_pct": -0.06,
             "reference_price": 2500,
-            "diff_to_target": -1101.0,
+            "diff_to_target": -1099.0,
             "target_down": -3.0
         },
         {
@@ -274,10 +274,10 @@
         {
             "name": "ＨＯＹＡ",
             "symbol": "7741.T",
-            "current_price": 24845.0,
-            "change_pct": 0.42,
+            "current_price": 24825.0,
+            "change_pct": 0.34,
             "reference_price": 12000,
-            "diff_to_target": -12845.0,
+            "diff_to_target": -12825.0,
             "target_down": -3.0
         },
         {
@@ -301,46 +301,46 @@
         {
             "name": "SCREENホールディングス",
             "symbol": "7735.T",
-            "current_price": 7221.0,
-            "change_pct": -1.31,
+            "current_price": 7218.0,
+            "change_pct": -1.35,
             "reference_price": 4000,
-            "diff_to_target": -3221.0,
+            "diff_to_target": -3218.0,
             "target_down": -5.0
         },
         {
             "name": "三菱ＨＣキャピタル",
             "symbol": "8593.T",
-            "current_price": 1301.5,
-            "change_pct": 0.5,
+            "current_price": 1301.0,
+            "change_pct": 0.46,
             "reference_price": 1000,
-            "diff_to_target": -301.5,
+            "diff_to_target": -301.0,
             "target_down": -2.0
         },
         {
             "name": "日本製鉄",
             "symbol": "5401.T",
-            "current_price": 712.6,
-            "change_pct": 0.93,
+            "current_price": 711.9,
+            "change_pct": 0.84,
             "reference_price": 400,
-            "diff_to_target": -312.6,
+            "diff_to_target": -311.9,
             "target_down": -2.0
         },
         {
             "name": "ホンダ",
             "symbol": "7267.T",
-            "current_price": 1867.0,
-            "change_pct": -0.4,
+            "current_price": 1866.5,
+            "change_pct": -0.43,
             "reference_price": 1000,
-            "diff_to_target": -867.0,
+            "diff_to_target": -866.5,
             "target_down": -2.0
         },
         {
             "name": "ＪＦＥホールディングス",
             "symbol": "5411.T",
-            "current_price": 1921.0,
-            "change_pct": 0.37,
+            "current_price": 1920.0,
+            "change_pct": 0.31,
             "reference_price": 1000,
-            "diff_to_target": -921.0,
+            "diff_to_target": -920.0,
             "target_down": -2.0
         },
         {
@@ -355,109 +355,109 @@
         {
             "name": "ＳＢＩホールディングス",
             "symbol": "8473.T",
-            "current_price": 2693.5,
-            "change_pct": -0.2,
+            "current_price": 2693.0,
+            "change_pct": -0.22,
             "reference_price": 2000,
-            "diff_to_target": -693.5,
+            "diff_to_target": -693.0,
             "target_down": -2.0
         },
         {
             "name": "三菱製鋼",
             "symbol": "5632.T",
-            "current_price": 2223.0,
-            "change_pct": 0.23,
+            "current_price": 2220.0,
+            "change_pct": 0.09,
             "reference_price": 1500,
-            "diff_to_target": -723.0,
+            "diff_to_target": -720.0,
             "target_down": -2.0
         },
         {
             "name": "楽天グループ",
             "symbol": "4755.T",
-            "current_price": 606.4,
-            "change_pct": -1.21,
+            "current_price": 604.6,
+            "change_pct": -1.5,
             "reference_price": 500,
-            "diff_to_target": -106.4,
+            "diff_to_target": -104.6,
             "target_down": -2.0
         },
         {
             "name": "三菱ＵＦＪ",
             "symbol": "8306.T",
-            "current_price": 3043.0,
-            "change_pct": -0.59,
+            "current_price": 3040.0,
+            "change_pct": -0.69,
             "reference_price": 2500,
-            "diff_to_target": -543.0,
+            "diff_to_target": -540.0,
             "target_down": -2.0
         },
         {
             "name": "三井住友FG",
             "symbol": "8316.T",
-            "current_price": 2946.0,
-            "change_pct": -0.87,
+            "current_price": 2944.0,
+            "change_pct": -0.94,
             "reference_price": 2500,
-            "diff_to_target": -446.0,
+            "diff_to_target": -444.0,
             "target_down": -2.0
         },
         {
             "name": "みずほFG",
             "symbol": "8411.T",
-            "current_price": 7478.0,
-            "change_pct": -1.03,
+            "current_price": 7472.0,
+            "change_pct": -1.11,
             "reference_price": 6000,
-            "diff_to_target": -1478.0,
+            "diff_to_target": -1472.0,
             "target_down": -2.0
         },
         {
             "name": "日立製作所",
             "symbol": "6501.T",
-            "current_price": 5879.0,
-            "change_pct": 0.03,
+            "current_price": 5877.0,
+            "change_pct": 0.0,
             "reference_price": 2500,
-            "diff_to_target": -3379.0,
+            "diff_to_target": -3377.0,
             "target_down": -2.0
         },
         {
             "name": "キーエンス",
             "symbol": "6861.T",
-            "current_price": 15425.0,
-            "change_pct": -1.47,
+            "current_price": 15410.0,
+            "change_pct": -1.56,
             "reference_price": 50000,
-            "diff_to_target": 34575.0,
+            "diff_to_target": 34590.0,
             "target_down": -3.0
         },
         {
             "name": "東京海上",
             "symbol": "8766.T",
-            "current_price": 583.0,
-            "change_pct": 0.59,
+            "current_price": 582.7,
+            "change_pct": 0.53,
             "reference_price": 300,
-            "diff_to_target": -283.0,
+            "diff_to_target": -282.7,
             "target_down": -2.0
         },
         {
             "name": "三菱重工業",
             "symbol": "7011.T",
-            "current_price": 3372.0,
-            "change_pct": -2.32,
+            "current_price": 3369.0,
+            "change_pct": -2.4,
             "reference_price": 2500,
-            "diff_to_target": -872.0,
+            "diff_to_target": -869.0,
             "target_down": -2.0
         },
         {
             "name": "任天堂",
             "symbol": "7974.T",
-            "current_price": 9428.0,
-            "change_pct": 1.05,
+            "current_price": 9446.0,
+            "change_pct": 1.24,
             "reference_price": 5500,
-            "diff_to_target": -3928.0,
+            "diff_to_target": -3946.0,
             "target_down": -2.0
         },
         {
             "name": "キオクシアホールディングス",
             "symbol": "285A.T",
-            "current_price": 8868.0,
-            "change_pct": -0.58,
+            "current_price": 8867.0,
+            "change_pct": -0.59,
             "reference_price": 7000,
-            "diff_to_target": -1868.0,
+            "diff_to_target": -1867.0,
             "target_down": -5.0
         },
         {
@@ -472,19 +472,19 @@
         {
             "name": "アドバンテスト",
             "symbol": "6857.T",
-            "current_price": 26640.0,
-            "change_pct": -2.15,
+            "current_price": 26655.0,
+            "change_pct": -2.09,
             "reference_price": 10000,
-            "diff_to_target": -16640.0,
+            "diff_to_target": -16655.0,
             "target_down": -5.0
         },
         {
             "name": "ルネサスエレクトロニクス",
             "symbol": "6723.T",
-            "current_price": 2524.5,
-            "change_pct": -0.59,
+            "current_price": 2521.5,
+            "change_pct": -0.71,
             "reference_price": 2500,
-            "diff_to_target": -24.5,
+            "diff_to_target": -21.5,
             "target_down": -3.0
         },
         {
@@ -499,46 +499,46 @@
         {
             "name": "レーザーテック",
             "symbol": "6920.T",
-            "current_price": 37230.0,
-            "change_pct": -1.9,
+            "current_price": 37240.0,
+            "change_pct": -1.87,
             "reference_price": 15000,
-            "diff_to_target": -22230.0,
+            "diff_to_target": -22240.0,
             "target_down": -5.0
         },
         {
             "name": "ＪＸ金属",
             "symbol": "5016.T",
-            "current_price": 1885.0,
-            "change_pct": -1.36,
+            "current_price": 1882.5,
+            "change_pct": -1.49,
             "reference_price": 2000,
-            "diff_to_target": 115.0,
+            "diff_to_target": 117.5,
             "target_down": -3.0
         },
         {
             "name": "信越化学工業",
             "symbol": "4063.T",
-            "current_price": 5478.0,
-            "change_pct": -0.62,
+            "current_price": 5477.0,
+            "change_pct": -0.63,
             "reference_price": 4000,
-            "diff_to_target": -1478.0,
+            "diff_to_target": -1477.0,
             "target_down": -3.0
         },
         {
             "name": "ＨＯＹＡ",
             "symbol": "7741.T",
-            "current_price": 24845.0,
-            "change_pct": 0.42,
+            "current_price": 24825.0,
+            "change_pct": 0.34,
             "reference_price": 12000,
-            "diff_to_target": -12845.0,
+            "diff_to_target": -12825.0,
             "target_down": -3.0
         },
         {
             "name": "ソニー",
             "symbol": "6758.T",
-            "current_price": 4253.0,
-            "change_pct": -0.21,
+            "current_price": 4250.0,
+            "change_pct": -0.28,
             "reference_price": 2000,
-            "diff_to_target": -2253.0,
+            "diff_to_target": -2250.0,
             "target_down": -3.0
         }
     ]
