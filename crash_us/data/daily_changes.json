@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-25 06:00:23",
+    "date": "2026-12-25 22:45:23",
     "stocks": [
         {
             "name": "Dow Jones Industrial Average",
@@ -49,10 +49,10 @@
         {
             "name": "ドル円",
             "symbol": "USDJPY=X",
-            "current_price": 161.91,
-            "change_pct": 0.09,
+            "current_price": 161.8,
+            "change_pct": -0.1,
             "reference_price": 150.0,
-            "diff_to_target": 11.91,
+            "diff_to_target": 11.8,
             "target_down": -2.0
         },
         {
@@ -68,7 +68,7 @@
             "name": "金先物(NY金)",
             "symbol": "GC=F",
             "current_price": 3646.7,
-            "change_pct": 0.78,
+            "change_pct": 0.0,
             "reference_price": 4000.0,
             "diff_to_target": -353.3,
             "target_down": -3.0
@@ -77,7 +77,7 @@
             "name": "WTI原油先物",
             "symbol": "CL=F",
             "current_price": 80.93,
-            "change_pct": -0.44,
+            "change_pct": 0.0,
             "reference_price": 70.0,
             "diff_to_target": 10.93,
             "target_down": -15.0
@@ -85,10 +85,10 @@
         {
             "name": "ビットコイン (USD)",
             "symbol": "BTC-USD",
-            "current_price": 48547.5,
-            "change_pct": 3.29,
+            "current_price": 49601.37,
+            "change_pct": 0.83,
             "reference_price": 60000.0,
-            "diff_to_target": -11452.5,
+            "diff_to_target": -10398.63,
             "target_down": -20.0
         },
         {
