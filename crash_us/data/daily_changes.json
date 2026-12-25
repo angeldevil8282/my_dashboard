@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-26 00:00:23",
+    "date": "2026-12-26 01:00:16",
     "stocks": [
         {
             "name": "Dow Jones Industrial Average",
@@ -85,10 +85,10 @@
         {
             "name": "ビットコイン (USD)",
             "symbol": "BTC-USD",
-            "current_price": 49434.84,
-            "change_pct": 0.49,
+            "current_price": 49419.16,
+            "change_pct": 0.46,
             "reference_price": 60000.0,
-            "diff_to_target": -10565.16,
+            "diff_to_target": -10580.84,
             "target_down": -20.0
         },
         {
