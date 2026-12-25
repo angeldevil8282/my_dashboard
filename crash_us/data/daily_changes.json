@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-25 22:45:23",
+    "date": "2026-12-25 23:45:23",
     "stocks": [
         {
             "name": "Dow Jones Industrial Average",
@@ -32,7 +32,7 @@
             "name": "NYSE FANG+ Index",
             "symbol": "^NYFANG",
             "current_price": 17986.83,
-            "change_pct": 1.62,
+            "change_pct": 0.55,
             "reference_price": 9000.0,
             "diff_to_target": 8986.83,
             "target_down": -5.0
@@ -85,10 +85,10 @@
         {
             "name": "ビットコイン (USD)",
             "symbol": "BTC-USD",
-            "current_price": 49601.37,
-            "change_pct": 0.83,
+            "current_price": 49497.37,
+            "change_pct": 0.62,
             "reference_price": 60000.0,
-            "diff_to_target": -10398.63,
+            "diff_to_target": -10502.63,
             "target_down": -20.0
         },
         {
