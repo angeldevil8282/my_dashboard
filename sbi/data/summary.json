@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026/12/28 14:27:22",
-    "prediction": -0.024,
+    "timestamp": "2026/12/28 15:00:40",
+    "prediction": 0.029,
     "coverage": "103/104",
     "params": {
         "coeff": 0.9,
@@ -9,63 +9,63 @@
     "sector_stats": [
         {
             "name": "銀行業",
-            "contrib": 0.0724
+            "contrib": 0.079
         },
         {
             "name": "海運業",
-            "contrib": 0.0287
-        },
-        {
-            "name": "情報・通信",
-            "contrib": -0.0278
-        },
-        {
-            "name": "電気機器",
-            "contrib": -0.0257
+            "contrib": 0.0336
         },
         {
             "name": "化学",
-            "contrib": 0.0181
+            "contrib": 0.0255
         },
         {
-            "name": "精密機器",
-            "contrib": -0.0161
+            "name": "電気機器",
+            "contrib": -0.024
+        },
+        {
+            "name": "情報・通信",
+            "contrib": -0.0191
         },
         {
             "name": "建設業",
-            "contrib": 0.0155
+            "contrib": 0.0169
+        },
+        {
+            "name": "保険業",
+            "contrib": 0.0137
         },
         {
             "name": "小売業",
-            "contrib": -0.0148
+            "contrib": -0.0133
         },
         {
             "name": "食料品",
-            "contrib": -0.0129
-        },
-        {
-            "name": "卸売業",
-            "contrib": -0.0126
-        },
-        {
-            "name": "非鉄金属",
-            "contrib": 0.0119
+            "contrib": -0.0118
         },
         {
             "name": "鉄鋼",
-            "contrib": 0.0111
+            "contrib": 0.0118
         },
         {
-            "name": "医薬品",
-            "contrib": 0.0102
+            "name": "非鉄金属",
+            "contrib": 0.0113
+        },
+        {
+            "name": "精密機器",
+            "contrib": -0.0111
         },
         {
             "name": "ガラス・土石",
-            "contrib": -0.01
+            "contrib": -0.011
+        },
+        {
+            "name": "医薬品",
+            "contrib": 0.0097
         },
         {
             "name": "繊維製品",
-            "contrib": -0.0093
+            "contrib": -0.0086
         },
         {
             "name": "サービス業",
@@ -73,39 +73,39 @@
         },
         {
             "name": "輸送用機器",
-            "contrib": -0.0072
+            "contrib": -0.0056
         },
         {
             "name": "不動産業",
-            "contrib": -0.0066
+            "contrib": -0.0049
         },
         {
-            "name": "保険業",
-            "contrib": 0.0057
-        },
-        {
-            "name": "ゴム製品",
-            "contrib": 0.0032
+            "name": "卸売業",
+            "contrib": -0.0044
         },
         {
             "name": "証券・先物",
             "contrib": 0.0031
         },
         {
-            "name": "その他製品",
-            "contrib": -0.0018
+            "name": "ゴム製品",
+            "contrib": 0.0026
         },
         {
             "name": "石油・石炭",
-            "contrib": 0.0016
+            "contrib": 0.0022
         },
         {
-            "name": "鉱業",
-            "contrib": 0.0007
+            "name": "その他製品",
+            "contrib": -0.0021
         },
         {
             "name": "機械",
-            "contrib": 0.0001
+            "contrib": 0.0014
+        },
+        {
+            "name": "鉱業",
+            "contrib": 0.001
         }
     ]
 }
