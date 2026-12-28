@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-26 06:00:23",
+    "date": "2026-12-28 22:45:23",
     "stocks": [
         {
             "name": "Dow Jones Industrial Average",
@@ -32,7 +32,7 @@
             "name": "NYSE FANG+ Index",
             "symbol": "^NYFANG",
             "current_price": 17986.83,
-            "change_pct": 0.55,
+            "change_pct": 0.0,
             "reference_price": 9000.0,
             "diff_to_target": 8986.83,
             "target_down": -5.0
@@ -49,46 +49,46 @@
         {
             "name": "ドル円",
             "symbol": "USDJPY=X",
-            "current_price": 161.8,
-            "change_pct": -0.1,
+            "current_price": 162.67,
+            "change_pct": 0.54,
             "reference_price": 150.0,
-            "diff_to_target": 11.8,
+            "diff_to_target": 12.67,
             "target_down": -2.0
         },
         {
             "name": "米10年国債利回り",
             "symbol": "^TNX",
-            "current_price": 5.03,
-            "change_pct": 0.0,
+            "current_price": 5.02,
+            "change_pct": -0.08,
             "reference_price": 3.0,
-            "diff_to_target": 2.03,
+            "diff_to_target": 2.02,
             "target_down": -10.0
         },
         {
             "name": "金先物(NY金)",
             "symbol": "GC=F",
-            "current_price": 3646.7,
-            "change_pct": 0.0,
+            "current_price": 3599.1,
+            "change_pct": -1.31,
             "reference_price": 4000.0,
-            "diff_to_target": -353.3,
+            "diff_to_target": -400.9,
             "target_down": -3.0
         },
         {
             "name": "WTI原油先物",
             "symbol": "CL=F",
-            "current_price": 80.93,
-            "change_pct": 0.0,
+            "current_price": 81.01,
+            "change_pct": 0.1,
             "reference_price": 70.0,
-            "diff_to_target": 10.93,
+            "diff_to_target": 11.01,
             "target_down": -15.0
         },
         {
             "name": "ビットコイン (USD)",
             "symbol": "BTC-USD",
-            "current_price": 49376.96,
-            "change_pct": 0.37,
+            "current_price": 48801.07,
+            "change_pct": -0.89,
             "reference_price": 60000.0,
-            "diff_to_target": -10623.04,
+            "diff_to_target": -11198.93,
             "target_down": -20.0
         },
         {
