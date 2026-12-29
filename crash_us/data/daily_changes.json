@@ -1,22 +1,22 @@
 {
-    "date": "2026-12-29 06:00:23",
+    "date": "2026-12-29 22:45:24",
     "stocks": [
         {
             "name": "Dow Jones Industrial Average",
             "symbol": "^DJI",
-            "current_price": 50482.13,
+            "current_price": 50481.92,
             "change_pct": -0.11,
             "reference_price": 39000.0,
-            "diff_to_target": 11482.13,
+            "diff_to_target": 11481.92,
             "target_down": -3.0
         },
         {
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "current_price": 7418.98,
+            "current_price": 7418.97,
             "change_pct": -0.16,
             "reference_price": 4500.0,
-            "diff_to_target": 2918.98,
+            "diff_to_target": 2918.97,
             "target_down": -5.0
         },
         {
@@ -31,64 +31,64 @@
         {
             "name": "NYSE FANG+ Index",
             "symbol": "^NYFANG",
-            "current_price": 17878.67,
-            "change_pct": -0.6,
+            "current_price": 17886.99,
+            "change_pct": -0.56,
             "reference_price": 9000.0,
-            "diff_to_target": 8878.67,
+            "diff_to_target": 8886.99,
             "target_down": -5.0
         },
         {
             "name": "PHLX Semiconductor Sector",
             "symbol": "^SOX",
-            "current_price": 9825.03,
+            "current_price": 9825.07,
             "change_pct": 0.84,
             "reference_price": 4000.0,
-            "diff_to_target": 5825.03,
+            "diff_to_target": 5825.07,
             "target_down": -6.0
         },
         {
             "name": "ドル円",
             "symbol": "USDJPY=X",
-            "current_price": 162.72,
-            "change_pct": 0.57,
+            "current_price": 162.73,
+            "change_pct": 0.04,
             "reference_price": 150.0,
-            "diff_to_target": 12.72,
+            "diff_to_target": 12.73,
             "target_down": -2.0
         },
         {
             "name": "米10年国債利回り",
             "symbol": "^TNX",
-            "current_price": 5.04,
-            "change_pct": 0.16,
+            "current_price": 5.06,
+            "change_pct": 0.44,
             "reference_price": 3.0,
-            "diff_to_target": 2.04,
+            "diff_to_target": 2.06,
             "target_down": -10.0
         },
         {
             "name": "金先物(NY金)",
             "symbol": "GC=F",
-            "current_price": 3606.3,
-            "change_pct": -1.11,
+            "current_price": 3611.2,
+            "change_pct": 0.22,
             "reference_price": 4000.0,
-            "diff_to_target": -393.7,
+            "diff_to_target": -388.8,
             "target_down": -3.0
         },
         {
             "name": "WTI原油先物",
             "symbol": "CL=F",
-            "current_price": 80.11,
-            "change_pct": -1.01,
+            "current_price": 79.74,
+            "change_pct": -0.19,
             "reference_price": 70.0,
-            "diff_to_target": 10.11,
+            "diff_to_target": 9.74,
             "target_down": -15.0
         },
         {
             "name": "ビットコイン (USD)",
             "symbol": "BTC-USD",
-            "current_price": 48624.4,
-            "change_pct": -1.25,
+            "current_price": 48105.26,
+            "change_pct": -1.76,
             "reference_price": 60000.0,
-            "diff_to_target": -11375.6,
+            "diff_to_target": -11894.74,
             "target_down": -20.0
         },
         {
@@ -184,10 +184,10 @@
         {
             "name": "ORACLE",
             "symbol": "ORCL",
-            "current_price": 117.69,
-            "change_pct": -1.96,
+            "current_price": 117.71,
+            "change_pct": -1.94,
             "reference_price": 115.0,
-            "diff_to_target": 2.69,
+            "diff_to_target": 2.71,
             "target_down": -7.0
         },
         {
@@ -211,10 +211,10 @@
         {
             "name": "TSMC",
             "symbol": "TSM",
-            "current_price": 348.07,
-            "change_pct": -0.01,
+            "current_price": 348.03,
+            "change_pct": -0.02,
             "reference_price": 145.0,
-            "diff_to_target": 203.07,
+            "diff_to_target": 203.03,
             "target_down": -6.0
         },
         {
@@ -346,55 +346,55 @@
         {
             "name": "Goldman Sachs",
             "symbol": "GS",
-            "current_price": 817.3,
-            "change_pct": -0.23,
+            "current_price": 817.37,
+            "change_pct": -0.22,
             "reference_price": 450.0,
-            "diff_to_target": 367.3,
+            "diff_to_target": 367.37,
             "target_down": -4.0
         },
         {
             "name": "Visa",
             "symbol": "V",
-            "current_price": 446.97,
-            "change_pct": -0.1,
+            "current_price": 447.08,
+            "change_pct": -0.07,
             "reference_price": 270.0,
-            "diff_to_target": 176.97,
+            "diff_to_target": 177.08,
             "target_down": -3.5
         },
         {
             "name": "American Express",
             "symbol": "AXP",
-            "current_price": 306.93,
-            "change_pct": 0.09,
+            "current_price": 306.86,
+            "change_pct": 0.07,
             "reference_price": 220.0,
-            "diff_to_target": 86.93,
+            "diff_to_target": 86.86,
             "target_down": -4.0
         },
         {
             "name": "Travelers",
             "symbol": "TRV",
-            "current_price": 386.63,
-            "change_pct": 0.17,
+            "current_price": 386.66,
+            "change_pct": 0.18,
             "reference_price": 220.0,
-            "diff_to_target": 166.63,
+            "diff_to_target": 166.66,
             "target_down": -3.5
         },
         {
             "name": "JPMorgan Chase",
             "symbol": "JPM",
-            "current_price": 311.48,
-            "change_pct": -0.01,
+            "current_price": 311.42,
+            "change_pct": -0.03,
             "reference_price": 170.0,
-            "diff_to_target": 141.48,
+            "diff_to_target": 141.42,
             "target_down": -4.0
         },
         {
             "name": "Caterpillar",
             "symbol": "CAT",
-            "current_price": 586.61,
-            "change_pct": -0.37,
+            "current_price": 586.31,
+            "change_pct": -0.42,
             "reference_price": 330.0,
-            "diff_to_target": 256.61,
+            "diff_to_target": 256.31,
             "target_down": -4.0
         },
         {
@@ -418,19 +418,19 @@
         {
             "name": "3M",
             "symbol": "MMM",
-            "current_price": 189.3,
-            "change_pct": 1.24,
+            "current_price": 189.33,
+            "change_pct": 1.25,
             "reference_price": 100.0,
-            "diff_to_target": 89.3,
+            "diff_to_target": 89.33,
             "target_down": -3.5
         },
         {
             "name": "IBM",
             "symbol": "IBM",
-            "current_price": 281.82,
-            "change_pct": -0.95,
+            "current_price": 281.79,
+            "change_pct": -0.96,
             "reference_price": 170.0,
-            "diff_to_target": 111.82,
+            "diff_to_target": 111.79,
             "target_down": -4.0
         },
         {
@@ -454,10 +454,10 @@
         {
             "name": "UnitedHealth",
             "symbol": "UNH",
-            "current_price": 355.28,
-            "change_pct": 1.41,
+            "current_price": 355.21,
+            "change_pct": 1.39,
             "reference_price": 300.0,
-            "diff_to_target": 55.28,
+            "diff_to_target": 55.21,
             "target_down": -3.5
         },
         {
@@ -472,37 +472,37 @@
         {
             "name": "Johnson & Johnson",
             "symbol": "JNJ",
-            "current_price": 259.16,
-            "change_pct": 0.54,
+            "current_price": 259.13,
+            "change_pct": 0.53,
             "reference_price": 160.0,
-            "diff_to_target": 99.16,
+            "diff_to_target": 99.13,
             "target_down": -3.5
         },
         {
             "name": "Home Depot",
             "symbol": "HD",
-            "current_price": 331.57,
-            "change_pct": -0.25,
+            "current_price": 331.55,
+            "change_pct": -0.26,
             "reference_price": 280.0,
-            "diff_to_target": 51.57,
+            "diff_to_target": 51.55,
             "target_down": -3.5
         },
         {
             "name": "McDonald's",
             "symbol": "MCD",
-            "current_price": 287.86,
-            "change_pct": 0.29,
+            "current_price": 287.81,
+            "change_pct": 0.27,
             "reference_price": 230.0,
-            "diff_to_target": 57.86,
+            "diff_to_target": 57.81,
             "target_down": -3.5
         },
         {
             "name": "Sherwin-Williams",
             "symbol": "SHW",
-            "current_price": 344.83,
-            "change_pct": -0.58,
+            "current_price": 344.77,
+            "change_pct": -0.59,
             "reference_price": 250.0,
-            "diff_to_target": 94.83,
+            "diff_to_target": 94.77,
             "target_down": -4.0
         },
         {
