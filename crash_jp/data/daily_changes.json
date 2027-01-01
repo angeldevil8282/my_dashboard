@@ -1,5 +1,5 @@
 {
-    "date": "2027-01-01 10:25:14",
+    "date": "2027-01-01 11:25:15",
     "stocks": [
         {
             "name": "日経平均",
@@ -49,10 +49,10 @@
         {
             "name": "ビットコイン(JPN)",
             "symbol": "BTC-JPY",
-            "current_price": 8004463.5,
-            "change_pct": -0.36,
+            "current_price": 8019734.0,
+            "change_pct": -0.17,
             "reference_price": 10000000,
-            "diff_to_target": 1995536.5,
+            "diff_to_target": 1980266.0,
             "target_down": -5.0
         },
         {
