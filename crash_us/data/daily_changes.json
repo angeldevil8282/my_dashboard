@@ -1,5 +1,5 @@
 {
-    "date": "2027-01-02 04:00:24",
+    "date": "2027-01-02 05:00:23",
     "stocks": [
         {
             "name": "Dow Jones Industrial Average",
@@ -85,10 +85,10 @@
         {
             "name": "ビットコイン (USD)",
             "symbol": "BTC-USD",
-            "current_price": 48955.37,
-            "change_pct": -0.74,
+            "current_price": 49043.33,
+            "change_pct": -0.57,
             "reference_price": 60000.0,
-            "diff_to_target": -11044.63,
+            "diff_to_target": -10956.67,
             "target_down": -20.0
         },
         {
